@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: "${RAILWAY_MYSQL_URL}"
+    username: "${RAILWAY_MYSQL_USERNAME}"
+    password: "${RAILWAY_MYSQL_PASSWORD}"
+    driver-class-name: com.mysql.cj.jdbc.Driver
+server:
+  port: 3360
+
+tonyenergy:
+  mysql:
+    proxy:
+      secret: "${RAILWAY_MYSQL_ACCESS_KEY}"
